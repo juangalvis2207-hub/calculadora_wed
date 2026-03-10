@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Ejercicios practicos html + css + js</h1>
+
+        <div class="ejercicio">
+            <h2>Ejercicio 1: Calcular IMC</h2>
+            <p>Calcular el IMC usando variables y operadores. Formula IMC = PESO / 
+            (Altura) <sup>2</sup></p>
+
+            <div class="input-group">
+                <label for="peso">peso (kg)</label>
+                <input type="number" name="pesoimc" id="pesoImc" placeholder=
+                "80.5" min="5" max="200" step="10" required
+                value="">
+            </div>
+
+             <div class="input-group">
+                <label for="alturaImc">altura (metros)</label>
+                <input type="number" name="alturaimc" id="alturaImc" placeholder=
+                "1.73" max="2.30" min="1" step="0.1" required 
+                value="">
+            </div>
+            <button>Calcular IMC</button>
+
+            <div class="resultadosImc" id="resultadoImc">
+                <h3>Tu IMC es:</h3>
+                <p id="valorImc"></p>
+                <p id="categoriaImc"></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
